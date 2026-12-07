@@ -11,6 +11,19 @@
   /* ── Translations ────────────────────────────────────────── */
   var T = {
     pl: {
+      'sp.role.anna': 'Fryzjerka i specjalistka Head Spa',
+      'headspa.book.anna': 'Umów Head Spa u Ani',
+      'services.colour.title': 'Poznaj nasze koloryzacje',
+      'service.grey-blending.title': 'Blendowanie siwizny',
+      'service.grey-blending.desc': 'Koloryzacja łącząca siwe włosy z pozostałym kolorem, aby uzyskać naturalne przejście.',
+      'service.airtouch.title': 'Airtouch',
+      'service.airtouch.desc': 'Technika rozjaśniania z płynnym przejściem do naturalnego koloru u nasady.',
+      'service.color-splash.title': 'Color Splash',
+      'service.color-splash.desc': 'Kolorowe akcenty lub pełna zmiana koloru: pasemko, bardzo krótkie włosy lub 100% włosów.',
+      'service.lived-in-blonde.title': 'Lived-in Blonde',
+      'service.lived-in-blonde.desc': 'Koloryzacja blond z miękkimi przejściami i naturalnym efektem odrostu.',
+      'service.dimensional-bronde.title': 'Dimensional Bronde',
+      'service.dimensional-bronde.desc': 'Połączenie tonów blond i brązu, które nadaje koloryzacji głębię.',
       /* Navigation */
       'nav.about':        'O nas',
       'nav.wellhair':     'Well Hair',
@@ -95,7 +108,7 @@
       /* Well Head section */
       'wh.title': 'Poznaj naszą strefę Well Head',
       'wh.from':  'Od',
-      'wh.desc':  'W sercu naszego wyjątkowego miejsca kryje się niepowtarzalne doświadczenie, które łączy w sobie sztukę masażu oraz tradycję japońskiej pielęgnacji. W Strefie Well Head zapraszamy do korzystania z dwóch eleganckich gabinetów masażu, które zostały zaprojektowane z myślą o zapewnieniu atmosfery intymności i spokoju.',
+      'wh.desc':  'W strefie Well Head zadbasz o skórę głowy i włosy podczas relaksujących rytuałów Head Spa.',
 
       /* Team */
       'team.sub':            'Nasz zespół',
@@ -163,7 +176,7 @@
       /* Well Head page */
       'whd.sub':   'Well Head',
       'whd.title': 'Witaj w Strefie Well Head',
-      'whd.body':  'W sercu naszego wyjątkowego miejsca kryje się niepowtarzalne doświadczenie, które łączy w sobie sztukę masażu oraz tradycję japońskiej pielęgnacji. W Strefie Well Head zapraszamy do korzystania z dwóch eleganckich gabinetów masażu, które zostały zaprojektowane z myślą o zapewnieniu atmosfery intymności i spokoju.<br>Nasza bogata oferta obejmuje zarówno relaksacyjne masaże twarzy, jak i pełne ciała, które skutecznie uwolnią Cię od stresu i napięcia dnia codziennego. Wyjątkowym punktem naszej propozycji jest Japanese Head Spa – niezwykłe doświadczenie, które łączy w sobie głęboką pielęgnację skóry głowy oraz harmonizujący masaż, nawiązujący do japońskich technik relaksacyjnych.',
+      'whd.body':  'Well Head to strefa Head Spa i pielęgnacji skóry głowy oraz włosów. Rytuały łączą oczyszczanie, indywidualnie dobraną pielęgnację i relaks.',
 
       /* Training page */
       'tr.sub':   'Szkolenia',
@@ -180,17 +193,15 @@
       'sp.role.hairdresser': 'Fryzjerka',
       'sp.role.julianna': 'Marketing i fotografia',
       'sp.role.laura': 'Stylistka Junior',
-      'sp.role.filip': 'Masażysta – strefa Well Head',
       'sp.hours.weekdays': 'Pon - Pt:',
       'sp.hours.saturday': 'Sobota:',
       'sp.bio.sara.full': 'Sara Batista Pereira to fryzjerka i ekspertka koloryzacji włosów, która z pasją prowadzi Studio Well od 2016 roku. Dzięki nieustannemu podnoszeniu kwalifikacji i wieloletniemu doświadczeniu zdobyła uznanie także na arenie międzynarodowej, stając się rozpoznawalną specjalistką w dziedzinie transformacji wizerunku.<br><br>Od 2018 roku Sara Batista Pereira prowadzi szkolenia fryzjerskie dla stylistów oraz właścicieli salonów, dzieląc się wiedzą i inspirując branżę do dalszego rozwoju. W 2021 roku otrzymała prestiżowe wyróżnienie – Małopolski Znak Jakości – co uprawnia ją do prowadzenia szkoleń współfinansowanych ze środków Unii Europejskiej, zakończonych uzyskaniem rejestrowanych certyfikatów. Sara Batista Pereira jest również członkinią Cechu Rzemiosł Różnych, co potwierdza jej profesjonalizm i przynależność do elitarnego grona rzemieślników branży fryzjerskiej.<br><br>Jej specjalnością są zaawansowane koloryzacje włosów oraz indywidualne projekty metamorfoz wizerunku, realizowane z wykorzystaniem dodatkowego wykształcenia w zakresie charakteryzacji. Wokół siebie zbudowała zespół kilku wykwalifikowanych specjalistów, którzy stale doskonalą swoje umiejętności, szkoląc się na arenie globalnej i wykonując najnowocześniejsze techniki koloryzacji uznawane w branży fryzjerskiej. Dzięki temu Studio Well może zapewniać klientom kompleksową i nowoczesną obsługę na najwyższym poziomie.<br><br>Dla Sary Batista Pereiry każdy klient jest traktowany holistycznie – uwzględniając nie tylko strukturę i kolor włosów, ale także osobowość i indywidualne potrzeby. To podejście pozwala tworzyć harmonijne, dopasowane metamorfozy podkreślające naturalne piękno i niepowtarzalny charakter każdej osoby.<br><br>Prywatnie Sara jest mamą dwóch córek i tworzy polsko-brazylijską rodzinę, co każdego roku owocuje inspirującymi podróżami do Brazylii.',
       'sp.bio.iulia.full': 'Iulia od 10 lat z pasją pracuje jako fryzjerka. Jej priorytetem jest estetyka oraz dbałość o każdy szczegół, co przekłada się na satysfakcję klientów. W salonie stawia na profesjonalizm i indywidualne podejście do każdej osoby. Szczególnie ceni pracę z siwizną i ma na swoim koncie wiele udanych koloryzacji u klientek, które są jej posiadaczkami.<br><br>W wolnym czasie uwielbia gotować oraz opiekować się roślinami, które dodają wyjątkowego uroku jej miejscu pracy. Zapraszamy do odwiedzenia jej w salonie, gdzie razem stworzycie coś niezwykłego!',
       'sp.bio.karolina.full': 'Karolina od 15 lat z pasją wykonuje zawód fryzjerki. Specjalizuje się w koloryzacji oraz strzyżeniach damskich i męskich. Każda metamorfoza to dla niej nowe wyzwanie, dlatego zawsze dąży do perfekcji i dba o każdy detal. Praca z ludźmi to jej największa motywacja. Do każdego klienta podchodzi indywidualnie, słucha potrzeb i dobiera fryzurę tak, aby podkreślić naturalne piękno. Wierzy, że fryzura potrafi odmienić nie tylko wygląd, ale i samopoczucie. Nieustannie rozwija umiejętności, śledzi trendy i uczestniczy w szkoleniach, aby oferować klientom to, co najlepsze.',
       'sp.bio.julianna.full': 'W Studio Well Julianna zajmuje się marketingiem oraz tworzeniem zdjęć i filmów do portfolio salonu. Jej prawdziwą pasją jest fotografia, dzięki której stara się uchwycić wyjątkowość każdej branży, w tym fryzjerskiej sztuki. Wierzy, że obrazy mają moc przyciągania i opowiadania historii. Prywatnie jest entuzjastką podróży, co pozwala jej szukać inspiracji w różnorodnych kulturach i miejscach. Uwielbia również aranżować przestrzeń oraz organizować eventy, aby tworzyć niezapomniane doświadczenia.',
-      'sp.bio.anna': 'Anna jest specjalistką od strzyżeń, stylizacji i pielęgnacji włosów z 17-letnim doświadczeniem w branży fryzjerskiej. Wyróżnia ją wyjątkowa dokładność i dbałość o detale — każdą wizytę rozpoczyna od wnikliwej konsultacji, dzięki której dokładnie poznaje potrzeby i oczekiwania klientki. Łączy techniczną precyzję z indywidualnym podejściem, tworząc fryzury dopasowane do struktury włosów i stylu życia klienta. Prywatnie pasjonuje się florystyką, co przekłada się na jej wyczucie formy, koloru i harmonii — cechy widoczne również w jej fryzjerskich realizacjach.',
+      'sp.bio.anna': 'Anna jest specjalistką od strzyżeń, stylizacji i pielęgnacji włosów z 17-letnim doświadczeniem w branży fryzjerskiej. Wyróżnia ją wyjątkowa dokładność i dbałość o detale — każdą wizytę rozpoczyna od wnikliwej konsultacji, dzięki której dokładnie poznaje potrzeby i oczekiwania klientki. Łączy techniczną precyzję z indywidualnym podejściem, tworząc fryzury dopasowane do struktury włosów i stylu życia klienta. Prywatnie pasjonuje się florystyką, co przekłada się na jej wyczucie formy, koloru i harmonii — cechy widoczne również w jej fryzjerskich realizacjach. Wykonuje również zabiegi Head Spa, łącząc pielęgnację skóry głowy i włosów z relaksem.',
       'sp.bio.anastasiya': 'Anastasiya to stylistka specjalizująca się w koloryzacjach i strzyżeniach. Choć ma krótszy staż zawodowy niż pozostałe stylistki w zespole Studio Well, wyróżnia ją duża dokładność oraz stałe dążenie do poszerzania umiejętności. Od czasu dołączenia do zespołu zrealizowała już kilkanaście koloryzacji, które spotkały się z pozytywnymi opiniami klientek zarówno na Booksy, jak i Google. Jej zaangażowanie i otwartość na rozwój sprawiają, że z każdą wizytą zdobywa coraz większe zaufanie klientek.<br><br>Posiada również doświadczenie trychologiczne – w Studio Well wykonuje badanie trychoskopowe (kamerą trychologiczną) skóry głowy i włosów, a także dobiera rytuały Head Spa dopasowane do konkretnych problemów klientek.',
       'sp.bio.laura': 'Laura rozpoczynała swoją przygodę w Studio Well jako stażystka, a dzięki zaangażowaniu i szybko zdobywanym umiejętnościom awansowała na stanowisko stylistki junior. Rozwija się również jako wizażystka – uczęszcza do Szkoły Wizażu i Charakteryzacji FAM w Krakowie. Oprócz wybranych technik koloryzacji i strzyżeń specjalizuje się w makijażu, na który można się do niej umówić bezpośrednio w naszym systemie rezerwacyjnym.',
-      'sp.bio.filip': 'Filip Handzlik jest masażystą odpowiedzialnym za strefę Well Head w Studio Well. Specjalizuje się w szerokim zakresie masaży, w tym leczniczym, klasycznym, relaksacyjnym, antycellulitowym oraz drenażu limfatycznym, dostosowując technikę do indywidualnych potrzeb każdego pacjenta.<br><br>W swojej pracy wykonuje również autorski, relaksacyjny rytuał Head Spa, który łączy pielęgnację skóry głowy i włosów z zabiegiem na twarz, szyję i dekolt, zapewniając kompleksowy relaks i regenerację.<br><br>Więcej informacji o strefie Well Head, a także materiały wideo z zabiegów, można znaleźć na Instagramie <a href="https://www.instagram.com/studiowell.head/" target="_blank" rel="noopener">@studiowell.head</a>.',
       /* Specialists page headings */
       'sp.about.sara':     'O Sarze Pereira',
       'sp.about.iulia':    'O Iulii Stepanenko',
@@ -208,8 +219,8 @@
       'seo.about.desc': 'Poznaj Studio Well w Krakowie: przestrzeń Well Hair i Well Head, gdzie fryzjerstwo premium, pielęgnacja i relaks tworzą spójne doświadczenie.',
       'seo.wellhair.title': 'Well Hair Kraków | Koloryzacja, strzyżenie i pielęgnacja',
       'seo.wellhair.desc': 'Well Hair w Studio Well Kraków: koloryzacje, strzyżenia i pielęgnacja włosów prowadzone przez doświadczonych stylistów.',
-      'seo.wellhead.title': 'Well Head Kraków | Japanese Head Spa i masaże',
-      'seo.wellhead.desc': 'Well Head w Studio Well Kraków: Japanese Head Spa, masaże relaksacyjne i pielęgnacja skóry głowy w spokojnej strefie wellness.',
+      'seo.wellhead.title': 'Well Head Kraków | Japanese Head Spa i pielęgnacja skóry głowy',
+      'seo.wellhead.desc': 'Well Head w Studio Well Kraków: Japanese Head Spa i pielęgnacja skóry głowy w spokojnej strefie wellness.',
       'seo.team.title': 'Specjaliści Studio Well Kraków | Styliści fryzur',
       'seo.team.desc': 'Poznaj zespół Studio Well w Krakowie: doświadczonych stylistów, kolorystów i specjalistów, którzy dbają o włosy i komfort klientek.',
       'seo.training.title': 'Szkolenia fryzjerskie Kraków | Studio Well',
@@ -221,6 +232,19 @@
     },
 
     en: {
+      'sp.role.anna': 'Hairdresser and Head Spa specialist',
+      'headspa.book.anna': 'Book Head Spa with Anna',
+      'services.colour.title': 'Explore our colour services',
+      'service.grey-blending.title': 'Grey blending',
+      'service.grey-blending.desc': 'Colour blending grey hair with the rest of the hair for a natural transition.',
+      'service.airtouch.title': 'Airtouch',
+      'service.airtouch.desc': 'A lightening technique with a soft transition to the natural colour at the roots.',
+      'service.color-splash.title': 'Color Splash',
+      'service.color-splash.desc': 'Colour accents or a full colour change: a strand, very short hair or all of the hair.',
+      'service.lived-in-blonde.title': 'Lived-in Blonde',
+      'service.lived-in-blonde.desc': 'Blonde colour with soft transitions and a natural grow-out effect.',
+      'service.dimensional-bronde.title': 'Dimensional Bronde',
+      'service.dimensional-bronde.desc': 'A blend of blonde and brown tones that adds depth to the colour.',
       /* Navigation */
       'nav.about':        'About Us',
       'nav.wellhair':     'Well Hair',
@@ -305,7 +329,7 @@
       /* Well Head section */
       'wh.title': 'Discover our Well Head zone',
       'wh.from':  'From',
-      'wh.desc':  'At the heart of our unique space lies an unforgettable experience that combines the art of massage with the tradition of Japanese care. In the Well Head zone we invite you to enjoy two elegant massage rooms, designed to offer an atmosphere of intimacy and calm.',
+      'wh.desc':  'In the Well Head zone, enjoy relaxing Head Spa rituals that care for your scalp and hair.',
 
       /* Team */
       'team.sub':            'Our Team',
@@ -373,7 +397,7 @@
       /* Well Head page */
       'whd.sub':   'Well Head',
       'whd.title': 'Welcome to the Well Head Zone',
-      'whd.body':  'At the heart of our unique space lies an unforgettable experience that combines the art of massage with the tradition of Japanese care. In the Well Head Zone we invite you to enjoy two elegant massage rooms designed to provide an atmosphere of intimacy and calm.<br>Our rich offer includes both relaxing facial and full body massages that will effectively free you from the stress and tension of daily life. The highlight of our offer is the Japanese Head Spa – an extraordinary experience that combines deep scalp care with a harmonising massage inspired by Japanese relaxation techniques.',
+      'whd.body':  'Well Head is our space for Head Spa and scalp and hair care. The rituals combine cleansing, individually selected care and relaxation.',
 
       /* Training page */
       'tr.sub':   'Training',
@@ -390,17 +414,15 @@
       'sp.role.hairdresser': 'Hairdresser',
       'sp.role.julianna': 'Marketing and photography',
       'sp.role.laura': 'Junior Stylist',
-      'sp.role.filip': 'Massage therapist – Well Head zone',
       'sp.hours.weekdays': 'Mon - Fri:',
       'sp.hours.saturday': 'Saturday:',
       'sp.bio.sara.full': 'Sara Batista Pereira is a hairdresser and hair colour expert who has passionately led Studio Well since 2016. Through continuous professional development and many years of experience, she has also gained international recognition as a specialist in image transformation.<br><br>Since 2018, Sara has delivered professional training for stylists and salon owners, sharing her knowledge and inspiring the industry to grow. In 2021 she received the prestigious Małopolska Quality Mark, authorising her to provide EU co-funded training programmes that conclude with registered certificates. She is also a member of the Guild of Various Crafts, confirming her professionalism and place among an elite group of hairdressing professionals.<br><br>Her speciality is advanced hair colouring and individually designed image transformations, supported by additional education in make-up and character styling. She has built a team of skilled specialists who continually develop their abilities through international training and the latest recognised colouring techniques. This enables Studio Well to provide comprehensive, modern service at the highest level.<br><br>Sara takes a holistic approach to every client, considering not only hair structure and colour, but also personality and individual needs. This approach creates harmonious, tailored transformations that highlight each persons natural beauty and unique character.<br><br>Outside work, Sara is the mother of two daughters and part of a Polish-Brazilian family, which brings inspiring journeys to Brazil every year.',
       'sp.bio.iulia.full': 'Iulia has worked as a hairdresser with passion for 10 years. Her priorities are aesthetics and attention to every detail, which translate into client satisfaction. At the salon she focuses on professionalism and an individual approach to every person. She especially enjoys working with grey hair and has completed many successful colour transformations for clients embracing their natural silver tones.<br><br>In her free time she loves cooking and caring for plants, which add a special charm to her workspace. Visit her at the salon and create something extraordinary together.',
       'sp.bio.karolina.full': 'Karolina has worked as a passionate hairdresser for 15 years. She specialises in colouring and both womens and mens haircuts. Every transformation is a new challenge, so she always strives for perfection and cares about every detail. Working with people is her greatest motivation. She approaches each client individually, listens to their needs and selects a hairstyle that highlights their natural beauty. She believes a hairstyle can transform not only appearance, but also wellbeing. She continually develops her skills, follows trends and attends training to offer clients the very best.',
       'sp.bio.julianna.full': 'At Studio Well, Julianna handles marketing and creates photos and videos for the salon portfolio. Her true passion is photography, through which she captures what makes every field unique, including the art of hairdressing. She believes images have the power to attract attention and tell stories. Outside work she loves travelling and finds inspiration in different cultures and places. She also enjoys designing spaces and organising events that create memorable experiences.',
-      'sp.bio.anna': 'Anna specialises in haircuts, styling and hair care and has 17 years of experience in the hairdressing industry. She stands out for her exceptional precision and attention to detail. Every appointment begins with a thorough consultation so she can fully understand the clients needs and expectations. She combines technical precision with an individual approach, creating hairstyles suited to hair structure and lifestyle. Outside work she is passionate about floristry, which shapes her sense of form, colour and harmony — qualities also visible in her hairdressing work.',
+      'sp.bio.anna': 'Anna specialises in haircuts, styling and hair care and has 17 years of experience in the hairdressing industry. She stands out for her exceptional precision and attention to detail. Every appointment begins with a thorough consultation so she can fully understand the clients needs and expectations. She combines technical precision with an individual approach, creating hairstyles suited to hair structure and lifestyle. Outside work she is passionate about floristry, which shapes her sense of form, colour and harmony — qualities also visible in her hairdressing work. She also performs Head Spa treatments, combining scalp and hair care with relaxation.',
       'sp.bio.anastasiya': 'Anastasiya is a stylist specialising in colouring and haircuts. Although she has less professional experience than the other Studio Well stylists, she stands out for her precision and constant drive to develop her skills. Since joining the team, she has completed many colour transformations that received positive reviews on both Booksy and Google. Her commitment and openness to learning earn greater client trust with every appointment.<br><br>She also has experience in trichology. At Studio Well she performs trichoscopic examinations of the scalp and hair using a specialist camera and selects Head Spa rituals tailored to specific client concerns.',
       'sp.bio.laura': 'Laura began her journey at Studio Well as an intern and, thanks to her commitment and rapidly developing skills, progressed to the role of junior stylist. She is also developing as a make-up artist at the FAM School of Make-up and Character Styling in Kraków. Alongside selected colouring and cutting techniques, she specialises in make-up appointments that can be booked directly through our reservation system.',
-      'sp.bio.filip': 'Filip Handzlik is the massage therapist responsible for the Well Head zone at Studio Well. He specialises in a wide range of treatments, including therapeutic, classic, relaxation and anti-cellulite massage as well as lymphatic drainage, adapting each technique to the individual needs of every client.<br><br>He also performs his own relaxing Head Spa ritual, combining scalp and hair care with a treatment for the face, neck and décolletage to provide comprehensive relaxation and recovery.<br><br>More information about the Well Head zone and treatment videos can be found on Instagram at <a href="https://www.instagram.com/studiowell.head/" target="_blank" rel="noopener">@studiowell.head</a>.',
       /* Specialists page headings */
       'sp.about.sara':     'About Sara Pereira',
       'sp.about.iulia':    'About Iulia Stepanenko',
@@ -418,8 +440,8 @@
       'seo.about.desc': 'Discover Studio Well in Kraków: Well Hair and Well Head, where premium hairdressing, care and relaxation form one refined experience.',
       'seo.wellhair.title': 'Well Hair Kraków | Colouring, Haircuts and Hair Care',
       'seo.wellhair.desc': 'Well Hair at Studio Well Kraków: colouring, haircuts and hair care by experienced stylists.',
-      'seo.wellhead.title': 'Well Head Kraków | Japanese Head Spa and Massage',
-      'seo.wellhead.desc': 'Well Head at Studio Well Kraków: Japanese Head Spa, relaxing massage and scalp care in a calm wellness zone.',
+      'seo.wellhead.title': 'Well Head Kraków | Japanese Head Spa and Scalp Care',
+      'seo.wellhead.desc': 'Well Head at Studio Well Kraków: Japanese Head Spa and scalp care in a calm wellness zone.',
       'seo.team.title': 'Studio Well Kraków Specialists | Hair Stylists',
       'seo.team.desc': 'Meet the Studio Well team in Kraków: experienced stylists, colourists and specialists caring for your hair and comfort.',
       'seo.training.title': 'Hairdressing Training Kraków | Studio Well',
