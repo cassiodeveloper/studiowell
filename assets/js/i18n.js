@@ -24,6 +24,10 @@
       'service.lived-in-blonde.desc': 'Koloryzacja blond z miękkimi przejściami i naturalnym efektem odrostu.',
       'service.dimensional-bronde.title': 'Dimensional Bronde',
       'service.dimensional-bronde.desc': 'Połączenie tonów blond i brązu, które nadaje koloryzacji głębię.',
+      'price.women': 'Strzyżenie damskie — każda długość',
+      'price.men.short': 'Strzyżenie męskie — włosy krótkie',
+      'price.men.long': 'Strzyżenie męskie — włosy długie',
+      'price.greyblend.4hand': 'Blendowanie siwizny na 4 ręce',
       /* Navigation */
       'nav.about':        'O nas',
       'nav.wellhair':     'Well Hair',
@@ -99,8 +103,8 @@
 
       /* Banners */
       'banner.v.title': 'Vouchery',
-      'banner.v.text':  'Treat someone you love with a voucher',
-      'banner.v.cta':   'Dowiedz się więcej',
+      'banner.v.text':  'Podaruj bliskiej osobie voucher. Napisz do nas: kontakt@studiowell.pl',
+      'banner.v.cta':   'Zapytaj o voucher',
       'banner.s.title': 'Subskrypcja',
       'banner.s.text':  'Zdobądź subskrypcję i korzystaj z obsługi VIP',
       'banner.s.cta':   'Subskrypcja',
@@ -200,7 +204,6 @@
       'sp.bio.karolina.full': 'Karolina od 15 lat z pasją wykonuje zawód fryzjerki. Specjalizuje się w koloryzacji oraz strzyżeniach damskich i męskich. Każda metamorfoza to dla niej nowe wyzwanie, dlatego zawsze dąży do perfekcji i dba o każdy detal. Praca z ludźmi to jej największa motywacja. Do każdego klienta podchodzi indywidualnie, słucha potrzeb i dobiera fryzurę tak, aby podkreślić naturalne piękno. Wierzy, że fryzura potrafi odmienić nie tylko wygląd, ale i samopoczucie. Nieustannie rozwija umiejętności, śledzi trendy i uczestniczy w szkoleniach, aby oferować klientom to, co najlepsze.',
       'sp.bio.julianna.full': 'W Studio Well Julianna zajmuje się marketingiem oraz tworzeniem zdjęć i filmów do portfolio salonu. Jej prawdziwą pasją jest fotografia, dzięki której stara się uchwycić wyjątkowość każdej branży, w tym fryzjerskiej sztuki. Wierzy, że obrazy mają moc przyciągania i opowiadania historii. Prywatnie jest entuzjastką podróży, co pozwala jej szukać inspiracji w różnorodnych kulturach i miejscach. Uwielbia również aranżować przestrzeń oraz organizować eventy, aby tworzyć niezapomniane doświadczenia.',
       'sp.bio.anna': 'Anna jest specjalistką od strzyżeń, stylizacji i pielęgnacji włosów z 17-letnim doświadczeniem w branży fryzjerskiej. Wyróżnia ją wyjątkowa dokładność i dbałość o detale — każdą wizytę rozpoczyna od wnikliwej konsultacji, dzięki której dokładnie poznaje potrzeby i oczekiwania klientki. Łączy techniczną precyzję z indywidualnym podejściem, tworząc fryzury dopasowane do struktury włosów i stylu życia klienta. Prywatnie pasjonuje się florystyką, co przekłada się na jej wyczucie formy, koloru i harmonii — cechy widoczne również w jej fryzjerskich realizacjach. Wykonuje również zabiegi Head Spa, łącząc pielęgnację skóry głowy i włosów z relaksem.',
-      'sp.bio.anastasiya': 'Anastasiya to stylistka specjalizująca się w koloryzacjach i strzyżeniach. Choć ma krótszy staż zawodowy niż pozostałe stylistki w zespole Studio Well, wyróżnia ją duża dokładność oraz stałe dążenie do poszerzania umiejętności. Od czasu dołączenia do zespołu zrealizowała już kilkanaście koloryzacji, które spotkały się z pozytywnymi opiniami klientek zarówno na Booksy, jak i Google. Jej zaangażowanie i otwartość na rozwój sprawiają, że z każdą wizytą zdobywa coraz większe zaufanie klientek.<br><br>Posiada również doświadczenie trychologiczne – w Studio Well wykonuje badanie trychoskopowe (kamerą trychologiczną) skóry głowy i włosów, a także dobiera rytuały Head Spa dopasowane do konkretnych problemów klientek.',
       'sp.bio.laura': 'Laura rozpoczynała swoją przygodę w Studio Well jako stażystka, a dzięki zaangażowaniu i szybko zdobywanym umiejętnościom awansowała na stanowisko stylistki junior. Rozwija się również jako wizażystka – uczęszcza do Szkoły Wizażu i Charakteryzacji FAM w Krakowie. Oprócz wybranych technik koloryzacji i strzyżeń specjalizuje się w makijażu, na który można się do niej umówić bezpośrednio w naszym systemie rezerwacyjnym.',
       /* Specialists page headings */
       'sp.about.sara':     'O Sarze Pereira',
@@ -245,6 +248,10 @@
       'service.lived-in-blonde.desc': 'Blonde colour with soft transitions and a natural grow-out effect.',
       'service.dimensional-bronde.title': 'Dimensional Bronde',
       'service.dimensional-bronde.desc': 'A blend of blonde and brown tones that adds depth to the colour.',
+      'price.women': 'Women’s haircut — all lengths',
+      'price.men.short': 'Men’s haircut — short hair',
+      'price.men.long': 'Men’s haircut — long hair',
+      'price.greyblend.4hand': 'Four-hands grey blending',
       /* Navigation */
       'nav.about':        'About Us',
       'nav.wellhair':     'Well Hair',
@@ -320,8 +327,8 @@
 
       /* Banners */
       'banner.v.title': 'Vouchers',
-      'banner.v.text':  'Treat someone you love with a voucher',
-      'banner.v.cta':   'Learn More',
+      'banner.v.text':  'Treat someone you love to a voucher. Email us at kontakt@studiowell.pl',
+      'banner.v.cta':   'Ask about a voucher',
       'banner.s.title': 'Membership',
       'banner.s.text':  'Get a subscription and enjoy VIP treatment',
       'banner.s.cta':   'Membership',
@@ -421,7 +428,6 @@
       'sp.bio.karolina.full': 'Karolina has worked as a passionate hairdresser for 15 years. She specialises in colouring and both womens and mens haircuts. Every transformation is a new challenge, so she always strives for perfection and cares about every detail. Working with people is her greatest motivation. She approaches each client individually, listens to their needs and selects a hairstyle that highlights their natural beauty. She believes a hairstyle can transform not only appearance, but also wellbeing. She continually develops her skills, follows trends and attends training to offer clients the very best.',
       'sp.bio.julianna.full': 'At Studio Well, Julianna handles marketing and creates photos and videos for the salon portfolio. Her true passion is photography, through which she captures what makes every field unique, including the art of hairdressing. She believes images have the power to attract attention and tell stories. Outside work she loves travelling and finds inspiration in different cultures and places. She also enjoys designing spaces and organising events that create memorable experiences.',
       'sp.bio.anna': 'Anna specialises in haircuts, styling and hair care and has 17 years of experience in the hairdressing industry. She stands out for her exceptional precision and attention to detail. Every appointment begins with a thorough consultation so she can fully understand the clients needs and expectations. She combines technical precision with an individual approach, creating hairstyles suited to hair structure and lifestyle. Outside work she is passionate about floristry, which shapes her sense of form, colour and harmony — qualities also visible in her hairdressing work. She also performs Head Spa treatments, combining scalp and hair care with relaxation.',
-      'sp.bio.anastasiya': 'Anastasiya is a stylist specialising in colouring and haircuts. Although she has less professional experience than the other Studio Well stylists, she stands out for her precision and constant drive to develop her skills. Since joining the team, she has completed many colour transformations that received positive reviews on both Booksy and Google. Her commitment and openness to learning earn greater client trust with every appointment.<br><br>She also has experience in trichology. At Studio Well she performs trichoscopic examinations of the scalp and hair using a specialist camera and selects Head Spa rituals tailored to specific client concerns.',
       'sp.bio.laura': 'Laura began her journey at Studio Well as an intern and, thanks to her commitment and rapidly developing skills, progressed to the role of junior stylist. She is also developing as a make-up artist at the FAM School of Make-up and Character Styling in Kraków. Alongside selected colouring and cutting techniques, she specialises in make-up appointments that can be booked directly through our reservation system.',
       /* Specialists page headings */
       'sp.about.sara':     'About Sara Pereira',
